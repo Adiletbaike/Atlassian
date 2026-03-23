@@ -16,7 +16,7 @@ module.exports = {
         'text-primary': '#f5f7fa',
       },
       fontFamily: {
-        sans: ['Inter', 'system-ui', 'sans-serif'],
+        sans: ['Atlassian Sans', 'system-ui', 'sans-serif'],
       },
       letterSpacing: {
         tight: '-0.02em',

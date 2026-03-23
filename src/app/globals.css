@@ -1,3 +1,5 @@
+@import '../fonts/atlassian-fonts.css';
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -5,7 +7,7 @@
 body {
   background-color: #1f1f26;
   color: #f4f5f7;
-  font-family: Inter, system-ui, -apple-system, Segoe UI, sans-serif;
+  font-family: 'Atlassian Sans', system-ui, -apple-system, Segoe UI, sans-serif;
 }
 
 .dot-grid {
@@ -13,14 +15,12 @@ body {
   background-size: 32px 32px;
   background-position: 0 0;
 }
-
+/* 
 .cursor-pointer-icon {
-  width: 0;
-  height: 0;
-  border-top: 10px solid transparent;
-  border-bottom: 10px solid transparent;
-  border-left: 14px solid #ffbc1f;
-  animation: pointerPulse 2.2s ease-in-out infinite;
+  width: 18px;
+  height: 18px;
+  display: block;
+  animation: pointerPulse 0.6s ease-in-out infinite;
 }
 
 @keyframes pointerPulse {
@@ -29,6 +29,6 @@ body {
     transform: translateY(0px) scale(1);
   }
   50% {
-    transform: translateY(-3px) scale(1.03);
+    transform: translateY(-3px) scale(1);
   }
-}
+} */
